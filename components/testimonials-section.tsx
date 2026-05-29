@@ -6,31 +6,31 @@ import { Star, ChevronLeft, ChevronRight, Quote } from "lucide-react"
 
 const testimonials = [
   {
-    name: "Carlos Eduardo",
-    role: "Cliente desde 2021",
+    name: "kewen Benício Lago",
+    role: "Cliente desde 2025",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop",
-    text: "A Dom Mateo elevou minha experiência de cuidados pessoais para outro nível. O ambiente é impecável e os profissionais são verdadeiros artistas. Nunca mais fui em outra barbearia.",
+    text: "Degradê top e atendimento maravilhoso. Servo de Deus top!!",
     rating: 5,
-  },
+  },  
   {
-    name: "Fernando Lima",
-    role: "Cliente desde 2022",
+    name: "Paoolo Gamers",
+    role: "Cliente desde 2025",
     image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1974&auto=format&fit=crop",
-    text: "Profissionalismo e qualidade excepcionais. Cada visita é uma experiência única. O Lucas entende exatamente o que preciso e sempre supera minhas expectativas.",
+    text: "Ambiente leve e descontraído com muita resenha e risada. Os barbeiros são muito simpaticos e proporcionam sempre um bom atendimento aos clientes",
     rating: 5,
   },
   {
-    name: "Ricardo Alves",
+    name: "Amorin",
     role: "Cliente desde 2023",
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop",
-    text: "Descobri a Dom Mateo por indicação e me tornei cliente fiel. O atendimento VIP, os produtos de qualidade e o resultado final são incomparáveis.",
+    text: "A barbearia está de parabéns. Excelente atendimento e serviço. Gostei muito de ter cortado meu cabelo e feito a barba. por um preço muito justo que valeu a pena pela excelencia dos serviços",
     rating: 5,
   },
   {
-    name: "Bruno Santos",
+    name: "Rodrigo Sampaio",
     role: "Cliente desde 2020",
     image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop",
-    text: "A melhor barbearia que já conheci. O ambiente é sofisticado, o atendimento é impecável e o resultado sempre perfeito. Recomendo de olhos fechados.",
+    text: "Atendimento excelente, lugar famíliar e ótima localização. Cabeleireiro Mateus é um ótimo cantor, pede pra ele dar uma palhinha 🤣",
     rating: 5,
   },
 ]

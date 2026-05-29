@@ -86,7 +86,7 @@ export function AppointmentSection() {
                 { 
                   icon: Phone, 
                   title: "Atendimento via WhatsApp", 
-                  desc: "(11) 99999-9999 - Resposta em até 30 min" 
+                  desc: "(11) 982519919 Resposta em até 30 min" 
                 },
               ].map((item, index) => (
                 <motion.div
@@ -287,7 +287,7 @@ export function AppointmentSection() {
                         value={formData.whatsapp}
                         onChange={(e) => setFormData({ ...formData, whatsapp: e.target.value })}
                         className="w-full pl-12 pr-4 py-4 bg-input border border-border/50 text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none transition-colors duration-300"
-                        placeholder="(11) 99999-9999"
+                        placeholder="(11) 98251-9919"
                       />
                     </div>
                   </div>

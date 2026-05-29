@@ -9,26 +9,26 @@ const services = [
   {
     title: "Corte Masculino",
     description: "Cortes precisos e modernos adaptados ao seu estilo pessoal.",
-    price: "R$ 60",
+    price: "R$ 40",
     duration: "45 min",
   },
   {
     title: "Barba",
     description: "Modelagem e tratamento completo para uma barba impecável.",
-    price: "R$ 45",
+    price: "R$ 25",
     duration: "30 min",
   },
   {
     title: "Corte + Barba",
     description: "O combo perfeito para uma transformação completa.",
-    price: "R$ 90",
+    price: "R$ 50",
     duration: "1h 15min",
     featured: true,
   },
   {
     title: "Pigmentação",
     description: "Técnica avançada para cobertura de fios brancos.",
-    price: "R$ 80",
+    price: "R$ 40",
     duration: "45 min",
   },
   {

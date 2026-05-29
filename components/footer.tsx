@@ -143,14 +143,14 @@ export function Footer() {
               <ul className="space-y-4">
                 <li className="flex items-center gap-3 text-sm text-muted-foreground">
                   <Phone className="w-4 h-4 text-primary shrink-0" />
-                  <Link href="tel:+5511999999999" className="hover:text-primary transition-colors">
-                    (11) 99999-9999
+                  <Link href="tel:+5511982519919" className="hover:text-primary transition-colors">
+                    (11) 98251-9919
                   </Link>
                 </li>
                 <li className="flex items-start gap-3 text-sm text-muted-foreground">
                   <MapPin className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                   <span>
-                    Av. Paulista, 1000<br />
+                    Av. Tenente Laudelino, 880A<br />
                     São Paulo - SP
                   </span>
                 </li>

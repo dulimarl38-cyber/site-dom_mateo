@@ -6,7 +6,7 @@ import { X } from "lucide-react"
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1976&auto=format&fit=crop",
+    src: "https://res.cloudinary.com/dhhge6bde/image/upload/v1780018876/fachada_matheus_nauylh.png",
     alt: "Interior barbearia premium",
     category: "Ambiente",
   },
@@ -16,22 +16,22 @@ const galleryImages = [
     category: "Cortes",
   },
   {
-    src: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2070&auto=format&fit=crop",
+    src: "https://res.cloudinary.com/dhhge6bde/image/upload/v1780018912/foto_6_barbearia_herjjc.jpg",
     alt: "Barba sendo feita",
     category: "Barba",
   },
   {
-    src: "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=2070&auto=format&fit=crop",
+    src: "https://res.cloudinary.com/dhhge6bde/image/upload/v1780020020/foto_7_barbearia_on5eet.jpg",
     alt: "Detalhe do corte",
     category: "Cortes",
   },
   {
-    src: "https://images.unsplash.com/photo-1634302086887-13b5281d7431?q=80&w=1974&auto=format&fit=crop",
+    src: "https://res.cloudinary.com/dhhge6bde/image/upload/v1780024504/foto_5_barbearia_cqyunj.jpg",
     alt: "Produtos premium",
     category: "Produtos",
   },
   {
-    src: "https://images.unsplash.com/photo-1596728325488-58c87691e9af?q=80&w=2070&auto=format&fit=crop",
+    src: "https://res.cloudinary.com/dhhge6bde/image/upload/v1780020145/foto_8_barbearia_rpbd1j.jpg",
     alt: "Ambiente sofisticado",
     category: "Ambiente",
   },

@@ -9,14 +9,14 @@ const barbers = [
     name: "Matheus Cavalcanti",
     role: "Fundador & Master Barber",
     specialty: "Cortes Clássicos",
-    image: "https://res.cloudinary.com/dhhge6bde/image/upload/v1779992364/mateus_barbeiro._foto_prof_lsinbq.png",
+    image: "https://res.cloudinary.com/dhhge6bde/image/upload/v1780020972/matheus_sorrindo_kkkk_hspvef.png",
     instagram: "dom_mateo"
   },
   {
     name: "Rafael Cubano",
     role: "Senior Barber",
     specialty: "Fade & Degradê",
-    image: "https://res.cloudinary.com/dhhge6bde/image/upload/v1779992376/foto_profissional_barbeiro_je4d41.png",
+    image: "https://res.cloudinary.com/dhhge6bde/image/upload/v1780020982/Foto_Profissional_Sorridente_ekoeh4.png",
   
   },
 ]

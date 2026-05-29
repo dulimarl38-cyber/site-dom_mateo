@@ -59,7 +59,7 @@ export function HeroSection() {
         >
           <span className="inline-flex items-center gap-3 text-[10px] lg:text-[11px] tracking-[0.4em] uppercase text-primary">
             <span className="w-8 h-px bg-primary" />
-            Premium Grooming
+          Bem Vindos
             <span className="w-8 h-px bg-primary" />
           </span>
         </motion.div>
@@ -120,7 +120,7 @@ export function HeroSection() {
             </span>
           </Link>
           <Link
-            href="https://wa.me/5511999999999"
+            href="https://wa.me/5511982519919"
             target="_blank"
             className="group w-full sm:w-auto px-10 py-4 border border-primary/30 text-foreground text-[11px] font-medium tracking-[0.25em] uppercase hover:border-primary hover:bg-primary/5 transition-all duration-500"
           >
